@@ -1,0 +1,3 @@
+# sever ka ander .gitignore ki file banai is ma wo files rakhain ga jo ham github pr push nhi karna chahata 
+/node_modules
+.env
